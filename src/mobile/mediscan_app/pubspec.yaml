@@ -1,0 +1,96 @@
+name: mediscan_app
+description: MediScan Enterprise Healthcare Platform - Mobile Application
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # State Management
+  flutter_riverpod: ^2.6.1
+  riverpod_annotation: ^2.6.1
+
+  # Networking
+  dio: ^5.7.0
+  retrofit: ^4.4.1
+  json_annotation: ^4.9.0
+  signalr_netcore: ^1.3.7
+
+  # Local Storage
+  sqflite: ^2.4.1
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  flutter_secure_storage: ^9.2.2
+  path_provider: ^2.1.5
+
+  # Camera & Image
+  camera: ^0.11.0+2
+  image_picker: ^1.1.2
+  image_cropper: ^8.0.2
+  image: ^4.3.0
+
+  # ML / Computer Vision
+  tflite_flutter: ^0.11.0
+  google_mlkit_barcode_scanning: ^0.12.0
+
+  # WebRTC & Communication
+  flutter_webrtc: ^0.12.1
+
+  # Firebase
+  firebase_core: ^3.8.0
+  firebase_messaging: ^15.1.5
+
+  # UI
+  flutter_svg: ^2.0.14
+  cached_network_image: ^3.4.1
+  fl_chart: ^0.69.2
+  shimmer: ^3.0.0
+  lottie: ^3.1.3
+
+  # Utilities
+  intl: ^0.19.0
+  uuid: ^4.5.1
+  connectivity_plus: ^6.1.0
+  local_auth: ^2.3.0
+  permission_handler: ^11.3.1
+  share_plus: ^10.1.2
+  url_launcher: ^6.3.1
+  pdf: ^3.11.1
+  printing: ^5.13.4
+  freezed_annotation: ^2.4.4
+  go_router: ^14.6.2
+  logger: ^2.5.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  build_runner: ^2.4.13
+  json_serializable: ^6.8.0
+  riverpod_generator: ^2.6.2
+  freezed: ^2.5.7
+  retrofit_generator: ^9.1.4
+  mockito: ^5.4.4
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/models/
+    - assets/lottie/
+
+  fonts:
+    - family: Vazirmatn
+      fonts:
+        - asset: assets/fonts/Vazirmatn-Regular.ttf
+        - asset: assets/fonts/Vazirmatn-Bold.ttf
+          weight: 700
